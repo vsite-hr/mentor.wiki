@@ -2,7 +2,7 @@ Due to Eclipse/Buildship still [lacking support](https://bugs.eclipse.org/bugs/s
 
 1. [Download](http://www.eclipse.org/) and install Eclipse
 
-1. [Download](https://github.com/vsite-hr/hive/mentor/Download) Hive source code
+1. [Download](https://github.com/vsite-hr/mentor/wiki/Download) Mentor source code
 
 1. Copy `<mentor>/src/main/dist/conf` to `<mentor>/conf` and prepare configuration:
 
