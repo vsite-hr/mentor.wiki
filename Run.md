@@ -1,4 +1,4 @@
-1. [Download](https://github.com/vsite-hr/hive/mentor/Download)
+1. [Download](https://github.com/vsite-hr/hive/mentor/Download) Mentor source code
 
 1. `./gradlew run`
 
