@@ -1,5 +1,11 @@
 1. [Download](https://github.com/vsite-hr/hive/mentor/Download) Mentor source code
 
+1. Go to `<mentor>/src/main/dist/conf` and prepare configuration:
+
+    1. Remove .template from filenames (`mentor.template.xml` becomes `mentor.xml` etc.)
+
+    1. Check configuration options in all files (at least update path to war folder in `jetty.xml:82` to `src/main/dist/war`)
+
 1. `./gradlew run`
 
 1. Test web services in browser:
