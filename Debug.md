@@ -6,7 +6,7 @@ Due to Eclipse/Buildship still [lacking support](https://bugs.eclipse.org/bugs/s
 
 1. Copy `<mentor>/src/main/dist/conf` to `<mentor>/conf` and prepare configuration:
 
-    1. Remove .template from filenames (`mentor.template.xml` becomes `mentor.xml` etc.)
+    1. Create real configuration files from templates by copying each *.template.* file to another one without .template in filename (`mentor.template.xml` becomes `mentor.xml` etc.)
 
     1. Check configuration options in all files (at least update path to war folder in `jetty.xml:82` to `src/main/dist/war`)
 
