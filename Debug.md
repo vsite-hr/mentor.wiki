@@ -10,6 +10,12 @@ Due to Eclipse/Buildship still [lacking support](https://bugs.eclipse.org/bugs/s
 
     1. Check configuration options in all files (at least update path to war folder in `jetty.xml:82` to `src/main/dist/war`)
 
+1. If Buildship is allready installed then skip this step.
+
+    1. In Ecipse "Help -> Install New Software... -> Work with -> Buildship"
+
+    1. Restart Eclipse
+
 1. Import project into Eclipse via "File -> Import -> Gradle -> Gradle Project"
 
 1. Create debug configuration in Eclipse:
