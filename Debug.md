@@ -12,7 +12,7 @@ Due to Eclipse/Buildship still [lacking support](https://bugs.eclipse.org/bugs/s
 
 1. If Buildship is allready installed then skip this step.
 
-    1. In Eclipse "Help -> Install New Software... -> Work with -> Buildship"
+    1. In Eclipse "Help -> Eclipse Marketplace -> Find -> Buildship"  (if installed, check if update is needed)
 
     1. Restart Eclipse
 
