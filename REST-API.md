@@ -312,4 +312,4 @@ Units of type `Text` have these additional attributes:
 | --- | --- |
 | **`markupType`** | Type of [markup](#markup-types) used to format text |
 | **`markup`** | Text formatted using markup |
-| **`markup`** | Text formatted using html (generated from markup) |
+| **`html`** | Text formatted using html (generated from markup) |
