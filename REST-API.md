@@ -35,7 +35,7 @@ For testing purposes, we recommend command line utility [curl](http://curl.haxx.
 | **`name`** | Show only users with given name (may be only part of name) |
 | **`email`** | Show only user (only one!) with given e-mail |
 | **`count`** | How many users to return (if omitted, all users are returned) |
-| **`offset`** | Ordinal at which to start counting (if ommited first `count` of users are returned) |
+| **`offset`** | Ordinal at which to start counting (if ommited first `count` users are returned) |
 
 **Response:** List of users.
 
