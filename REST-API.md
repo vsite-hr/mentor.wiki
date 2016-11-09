@@ -166,7 +166,7 @@ Mandatory parameters are printed in **bold**.
 
 | Parameter | Description |
 | ------- | ----------- |
-| **`type`** | Show only units of given [[type|unit-types]] |
+| **`type`** | Show only units of given [type](#unit-types) |
 | **`title`** | Show only units with given title (may be only part of title) |
 | **`author`** | Show only units from this author (given as ID) |
 | **`lecture`** | Show only units from this lecture (given as ID) |
@@ -205,7 +205,7 @@ Mandatory parameters are printed in **bold**.
 
 All parameters must be [URL-encoded](https://en.wikipedia.org/wiki/Percent-encoding).
 
-## [Unit types](#unit-types)
+## Unit types
 
 Mentor supports unit of following types:
 
