@@ -207,8 +207,6 @@ All parameters must be [URL-encoded](https://en.wikipedia.org/wiki/Percent-encod
 
 ## Unit types
 
-Mentor supports unit of following types:
-
 | Type | Description |
 | --- | --- |
 | **`Text`** | Textual unit. May contain embedded multimedia. |
@@ -217,6 +215,15 @@ Mentor supports unit of following types:
 | **`Image`** | Unit with only one image. |
 | **`Quiz`** | Unit consisting of several questions and their answers. Answers are not displayed initially, but are available after user click to disclosure link. |
 | **`Series`** | Unit composed of several textual sub-units. Initially is displayed only first and others are revealed after clicking on some form of "next" link. |
+
+---
+
+## Markup types
+
+| Type | Description |
+| --- | --- |
+| **`None`** | Plain text, without any markup. |
+| **`Markdown`** | [Markdown](https://en.wikipedia.org/wiki/Markdown) |
 
 # Entities
 
@@ -295,9 +302,9 @@ Mentor supports unit of following types:
 | Attribute | Description |
 | --- | --- |
 | **`id`** | Mentor's internal identificator for this unit |
-| **`type`** | Unit [type](#unit-type) |
+| **`type`** | Unit [type](#unit-types) |
 | **`title`** | Unit title |
 | **`author`** | [User](#user) that owns this unit |
-| **`markupType`** | Type of markup used to format text |
+| **`markupType`** | Type of [markup](#markup-types) used to format text |
 | **`markup`** | Text formatted using markup |
 | **`markup`** | Text formatted using html (generated from markup) |
