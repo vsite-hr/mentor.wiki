@@ -20,7 +20,7 @@ Mandatory parameters are printed with _emphasis_.
 
 **Parameters:** None
 
-**Response:** Application status.
+**Response:** Application [status](#status).
 
 **Examples:**
 
@@ -315,3 +315,15 @@ Units of type `Text` have these additional attributes:
 | **`markupType`** | Type of [markup](#markup-types) used to format text |
 | **`markup`** | Text formatted using markup |
 | **`html`** | Text formatted using html (generated from markup) |
+
+## Status
+
+```
+{
+	version: "0.1-pre",
+}
+```
+
+| Attribute | Description |
+| --- | --- |
+| **`version`** | Application's version |
