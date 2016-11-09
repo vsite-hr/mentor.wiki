@@ -1,12 +1,14 @@
-Mentor exposes several REST endpoints. All endpoints are nested under
+Mentor exposes several REST services nested under
 
    `<base-mentor-url>/api/`
 
 All services return responses in JSON format.
 
-Mandatory parameters are printed in **bold**.
-
 For testing purposes, we recommend command line utility [curl](http://curl.haxx.se/) or Chrome extension [Postman](https://chrome.google.com/webstore/detail/fhbjgbiflinjbdggehcddcbncdddomop).
+
+# Services
+
+Mandatory parameters are printed in **bold**.
 
 ## Application status
 
@@ -22,7 +24,9 @@ For testing purposes, we recommend command line utility [curl](http://curl.haxx.
 
 * http://localhost:1800/api/status
 
-## Users list
+---
+
+## Users
 
 **URL:** http://localhost:1800/api/user/list
 
@@ -35,7 +39,7 @@ For testing purposes, we recommend command line utility [curl](http://curl.haxx.
 | **`name`** | Show only users with given name (may be only part of name) |
 | **`email`** | Show only user (only one!) with given e-mail |
 | **`count`** | How many users to return (if omitted, all users are returned) |
-| **`offset`** | Ordinal at which to start counting (if ommited first `count` users are returned) |
+| **`offset`** | Ordinal at which to start counting (if omitted first `count` users are returned) |
 
 **Response:** List of users.
 
@@ -45,5 +49,169 @@ For testing purposes, we recommend command line utility [curl](http://curl.haxx.
 
 * http://localhost:1800/api/user/list?name=tesla
 
+---
+
 ## User details
 
+**URL:** http://localhost:1800/api/user/{id}
+
+**HTTP method:** GET
+
+**Parameters:** None
+
+**Response:** User details.
+
+**Examples:**
+
+* http://localhost:1800/api/user/5da6bf98-a467-11e6-aedd-4485006d0fd8
+
+---
+
+## Courses
+
+**URL:** http://localhost:1800/api/course/list
+
+**HTTP method:** GET
+
+**Parameters:**
+
+| Parameter | Description |
+| ------- | ----------- |
+| **`title`** | Show only courses with given title (may be only part of title) |
+| **`author`** | Show only courses from this author (given as ID) |
+| **`count`** | How many courses to return (if omitted, all courses are returned) |
+| **`offset`** | Ordinal at which to start counting (if omitted first `count` courses are returned) |
+
+**Response:** List of courses.
+
+**Examples:**
+
+* http://localhost:1800/api/course/list
+
+* http://localhost:1800/api/course/list?title=current
+
+* http://localhost:1800/api/course/list?author=5da6bf98-a467-11e6-aedd-4485006d0fd8
+
+---
+
+## Course details
+
+**URL:** http://localhost:1800/api/course/{id}
+
+**HTTP method:** GET
+
+**Parameters:** None
+
+**Response:** Course details.
+
+**Examples:**
+
+* http://localhost:1800/api/course/f0aabc82-a475-11e6-aedd-4485006d0fd8
+
+---
+
+## Lectures
+
+**URL:** http://localhost:1800/api/lecture/list
+
+**HTTP method:** GET
+
+**Parameters:**
+
+| Parameter | Description |
+| ------- | ----------- |
+| **`title`** | Show only lectures with given title (may be only part of title) |
+| **`author`** | Show only lectures from this author (given as ID) |
+| **`course`** | Show only lectures from this course (given as ID) |
+| **`count`** | How many lectures to return (if omitted, all lectures are returned) |
+| **`offset`** | Ordinal at which to start counting (if omitted first `count` lectures are returned) |
+
+**Response:** List of lectures.
+
+**Examples:**
+
+* http://localhost:1800/api/lecture/list
+
+* http://localhost:1800/api/lecture/list?title=transmission
+
+* http://localhost:1800/api/lecture/list?course=f0aabc82-a475-11e6-aedd-4485006d0fd8
+
+* http://localhost:1800/api/lecture/list?title=transmission&course=f0aabc82-a475-11e6-aedd-4485006d0fd8
+
+---
+
+## Lecture details
+
+**URL:** http://localhost:1800/api/lecture/{id}
+
+**HTTP method:** GET
+
+**Parameters:** None
+
+**Response:** Lecture details.
+
+**Examples:**
+
+* http://localhost:1800/api/lecture/200ceefa-a476-11e6-aedd-4485006d0fd8
+
+---
+
+## Units
+
+**URL:** http://localhost:1800/api/unit/list
+
+**HTTP method:** GET
+
+**Parameters:**
+
+| Parameter | Description |
+| ------- | ----------- |
+| **`type`** | Show only units of given [[type|unit-types]] |
+| **`title`** | Show only units with given title (may be only part of title) |
+| **`author`** | Show only units from this author (given as ID) |
+| **`lecture`** | Show only units from this lecture (given as ID) |
+| **`count`** | How many units to return (if omitted, all units are returned) |
+| **`offset`** | Ordinal at which to start counting (if omitted first `count` units are returned) |
+
+**Response:** List of units.
+
+**Examples:**
+
+* http://localhost:1800/api/unit/list
+
+* http://localhost:1800/api/unit/list?title=transmission
+
+* http://localhost:1800/api/unit/list?author=5da6bf98-a467-11e6-aedd-4485006d0fd8
+
+---
+
+## Unit details
+
+**URL:** http://localhost:1800/api/unit/{id}
+
+**HTTP method:** GET
+
+**Parameters:** None
+
+**Response:** Unit details.
+
+**Examples:**
+
+* http://localhost:1800/api/unit/b8ebe73e-a476-11e6-aedd-4485006d0fd8
+
+---
+
+# Parameter formats
+
+All parameters must be [URL-encoded](https://en.wikipedia.org/wiki/Percent-encoding).
+
+## [Unit types](#unit-types)
+
+Mentor supports unit of following types:
+
+| **Text** | Textual unit. May contain embedded multimedia. |
+| **Video** | Unit with only one video. |
+| **Audio** | Unit with only one audio recording. |
+| **Image** | Unit with only one image. |
+| **Quiz** | Unit consisting of several questions and their answers. Answers are not displayed initially, but are available after user click to disclosure link. |
+| **Series** | Unit composed of several textual sub-units. Initially is displayed only first and others are revealed after clicking on some form of "next" link. |
