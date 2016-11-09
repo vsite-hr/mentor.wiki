@@ -27,3 +27,5 @@
 1. `git clone git@github.com:vsite-hr/mentor.git`
 
 1. `cd mentor`
+
+1. Create gradle.properties from given template with locale-specific configuration
