@@ -3,7 +3,9 @@ Mentor exposes several REST endpoints. All endpoints are nested under
    `<base-mentor-url>/api/`
 
 All services return responses in JSON format.
+
 Mandatory parameters are printed in **bold**.
+
 For testing purposes, we recommend command line utility [curl](http://curl.haxx.se/) or Chrome extension [Postman](https://chrome.google.com/webstore/detail/fhbjgbiflinjbdggehcddcbncdddomop).
 
 ## Application status
