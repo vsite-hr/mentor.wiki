@@ -1,8 +1,8 @@
 Mentor exposes several REST services nested under
 
-   `_<base-mentor-url>_/api/`
+   `<base-mentor-url>/api/`
 
-By default, _<base-mentor-url>_ is `http://localhost:1800`
+By default, _base-mentor-url_ is `http://localhost:1800`
 
 All services return responses in JSON format.
 
