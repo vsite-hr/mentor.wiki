@@ -6,6 +6,8 @@
 
     1. Check configuration options in all files (at least update path to war folder in `jetty.xml:82` to `src/main/dist/war`)
 
+1. `./gradlew build`
+
 1. `./gradlew run`
 
 1. Test [REST API](REST-API) in browser
