@@ -305,6 +305,11 @@ All parameters must be [URL-encoded](https://en.wikipedia.org/wiki/Percent-encod
 | **`type`** | Unit [type](#unit-types) |
 | **`title`** | Unit title |
 | **`author`** | [User](#user) that owns this unit |
+
+Units of type `Text` have these additional attributes:
+
+| Attribute | Description |
+| --- | --- |
 | **`markupType`** | Type of [markup](#markup-types) used to format text |
 | **`markup`** | Text formatted using markup |
 | **`markup`** | Text formatted using html (generated from markup) |
