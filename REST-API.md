@@ -10,36 +10,36 @@ For testing purposes, we recommend command line utility [curl](http://curl.haxx.
 
 ## Application status
 
-URL: http://localhost:1800/api/status
+**URL:** http://localhost:1800/api/status
 
-HTTP method: GET
+**HTTP method:** GET
 
-Parameters: None
+**Parameters:** None
 
-Response: Application status.
+**Response:** Application status.
 
-Examples:
+**Examples:**
 
 * http://localhost:1800/api/status
 
 ## Users list
 
-URL http://localhost:1800/api/user/list
+**URL:** http://localhost:1800/api/user/list
 
-HTTP method: GET
+**HTTP method:** GET
 
-Parameters:
+**Parameters:**
 
 | Parameter | Description |
 | ------- | ----------- |
-| `name` | Show only users with given name (may be only part of name) |
-| `email` | Show only user (only one!) with given e-mail |
-| `count` | How many users to return (if omitted, all users are returned) |
-| `offset` | Ordinal at which to start counting (if ommited first `count` of users are returned) |
+| **`name`** | Show only users with given name (may be only part of name) |
+| **`email`** | Show only user (only one!) with given e-mail |
+| **`count`** | How many users to return (if omitted, all users are returned) |
+| **`offset`** | Ordinal at which to start counting (if ommited first `count` of users are returned) |
 
-Response: List of users.
+**Response:** List of users.
 
-Examples:
+**Examples:**
 
 * http://localhost:1800/api/user/list
 
