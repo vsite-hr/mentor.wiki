@@ -1,9 +1,11 @@
 [Introduction](https://github.com/vsite-hr/mentor/wiki)
 
-[Configuration](https://github.com/vsite-hr/mentor/wiki/Configuration)
+[Configuration](Configuration)
 
-[Prerequisites](https://github.com/vsite-hr/mentor/wiki/Prerequisites)
+[Prerequisites](Prerequisites)
 
-[Run](https://github.com/vsite-hr/mentor/wiki/Run)
+[Run](Run)
 
-[Debug](https://github.com/vsite-hr/mentor/wiki/Debug)
+[Debug](Debug)
+
+[REST API](REST-API)
