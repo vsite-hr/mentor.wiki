@@ -10,17 +10,17 @@ For testing purposes, we recommend command line utility [curl](http://curl.haxx.
 
 ## Application status
 
-URL: http://localhost:1800/api/status
+   URL: http://localhost:1800/api/status
 
-HTTP method: GET
+   HTTP method: GET
 
-Parameters: None
+   Parameters: None
 
-Response: Application status.
+   Response: Application status.
 
-Examples:
+   Examples:
 
-* http://localhost:1800/api/status
+      * http://localhost:1800/api/status
 
 ## Users list
 
