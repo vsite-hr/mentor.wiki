@@ -232,9 +232,9 @@ Mentor supports unit of following types:
 
 | Attribute | Description |
 | --- | --- |
-| **`id`** | Mentors internal identificator for this user |
-| **`email`** | Users e-mail |
-| **`name`** | Users full name |
+| **`id`** | Mentor's internal identificator for this user |
+| **`email`** | User's e-mail |
+| **`name`** | User's full name |
 
 ---
 
@@ -251,7 +251,53 @@ Mentor supports unit of following types:
 
 | Attribute | Description |
 | --- | --- |
-| **`id`** | Mentors internal identificator for this course |
+| **`id`** | Mentor's internal identificator for this course |
 | **`title`** | Course title |
 | **`description`** | Course description |
 | **`author`** | [User](#user) that owns this course |
+
+---
+
+## Lecture
+
+```
+{
+	id: "200ceefa-a476-11e6-aedd-4485006d0fd8",
+	title: "Transmission",
+	description: "Electric power transmission is the bulk movement of electrical energy from a generating site, such as a power plant, to an electrical substation"
+	author: { /* user */ }
+}
+```
+
+| Attribute | Description |
+| --- | --- |
+| **`id`** | Mentor's internal identificator for this lecture |
+| **`title`** | Lecture title |
+| **`description`** | Lecture description |
+| **`author`** | [User](#user) that owns this lecture |
+
+---
+
+## Unit
+
+```
+{
+	id: "b8ebe73e-a476-11e6-aedd-4485006d0fd8",
+	type: "Text",
+	title: "Overhead transmission",
+	author: { /* user */ },
+	markupType: "Markdown",
+	markup: "High-voltage overhead conductors are not covered by insulation. [...]",
+	html: "High-voltage overhead conductors are not covered by insulation.  [...]"
+}
+```
+
+| Attribute | Description |
+| --- | --- |
+| **`id`** | Mentor's internal identificator for this unit |
+| **`type`** | Unit [type](#unit-type) |
+| **`title`** | Unit title |
+| **`author`** | [User](#user) that owns this unit |
+| **`markupType`** | Type of markup used to format text |
+| **`markup`** | Text formatted using markup |
+| **`markup`** | Text formatted using html (generated from markup) |
