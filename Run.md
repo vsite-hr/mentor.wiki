@@ -1,4 +1,4 @@
-1. [Download](https://github.com/vsite-hr/hive/mentor/Download) Mentor source code
+1. [Download && configure](https://github.com/vsite-hr/hive/mentor/Prerequisites) infrastructure and Mentor source code
 
 1. Go to `<mentor>/src/main/dist/conf` and prepare configuration:
 
