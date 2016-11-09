@@ -20,7 +20,7 @@ For testing purposes, we recommend command line utility [curl](http://curl.haxx.
 
    Examples:
 
-      * http://localhost:1800/api/status
+   * http://localhost:1800/api/status
 
 ## Users list
 
