@@ -209,6 +209,8 @@ All parameters must be [URL-encoded](https://en.wikipedia.org/wiki/Percent-encod
 
 Mentor supports unit of following types:
 
+| Type | Description |
+| --- | --- |
 | **Text** | Textual unit. May contain embedded multimedia. |
 | **Video** | Unit with only one video. |
 | **Audio** | Unit with only one audio recording. |
