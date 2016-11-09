@@ -2,7 +2,7 @@
 
 [Configuration](https://github.com/vsite-hr/mentor/wiki/Configuration)
 
-[Download](https://github.com/vsite-hr/mentor/wiki/Download)
+[Prerequisites](https://github.com/vsite-hr/mentor/wiki/Prerequisites)
 
 [Run](https://github.com/vsite-hr/mentor/wiki/Run)
 
