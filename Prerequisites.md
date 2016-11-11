@@ -24,7 +24,8 @@
 
 1. Install [Git](https://git-scm.com/) (possible alternative on Windows: [TortoiseGit](https://tortoisegit.org/))
 
-1. `git clone git@github.com:vsite-hr/mentor.git`
+1. `git clone git@github.com:vsite-hr/mentor.git` or 'git clone https://github.com/vsite-hr/mentor.git'
+
 
 1. `cd mentor`
 
