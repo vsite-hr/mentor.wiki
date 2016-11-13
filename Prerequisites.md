@@ -9,8 +9,9 @@
      WITH OWNER = postgres
           ENCODING = 'UTF8'
           TABLESPACE = pg_default
-          LC_COLLATE = 'en_US.UTF-8'
-          LC_CTYPE = 'en_US.UTF-8'
+          TEMPLATE = 'template0'
+          LC_COLLATE = 'C'
+          LC_CTYPE = 'C'
           CONNECTION LIMIT = -1;
    ```
 
