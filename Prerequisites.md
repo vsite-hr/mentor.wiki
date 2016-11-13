@@ -22,7 +22,15 @@
      PASSWORD 'secret'
      NOSUPERUSER INHERIT NOCREATEDB NOCREATEROLE NOREPLICATION;
    ```
-
+1. Windows users only:: 
+		- Select databse `mentor` and open _Tools -> Query tool_
+   ```
+	CREATE COLLATION pg_catalog."hr_HR" (
+		LC_COLLATE = 'Croatian_Croatia.1250',
+		LC_CTYPE = 'Croatian_Croatia.1250'
+	);
+   ```
+   
 1. Install [Git](https://git-scm.com/) (possible alternative on Windows: [TortoiseGit](https://tortoisegit.org/))
 
 1. `git clone https://github.com/vsite-hr/mentor.git`
