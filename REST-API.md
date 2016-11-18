@@ -88,11 +88,11 @@ Mandatory parameters are printed with _emphasis_.
 
 **Examples:**
 
-* http://localhost:1800/api/course/list
+* http://localhost:1800/api/courses/list
 
-* http://localhost:1800/api/course/list?title=current
+* http://localhost:1800/api/courses/list?title=current
 
-* http://localhost:1800/api/course/list?author=5da6bf98-a467-11e6-aedd-4485006d0fd8
+* http://localhost:1800/api/courses/list?author=5da6bf98-a467-11e6-aedd-4485006d0fd8
 
 ---
 
@@ -108,13 +108,13 @@ Mandatory parameters are printed with _emphasis_.
 
 **Examples:**
 
-* http://localhost:1800/api/course/f0aabc82-a475-11e6-aedd-4485006d0fd8
+* http://localhost:1800/api/courses/f0aabc82-a475-11e6-aedd-4485006d0fd8
 
 ---
 
 ## New course
 
-**URL:** http://localhost:1800/api/course
+**URL:** http://localhost:1800/api/courses
 
 **HTTP method:** POST
 
@@ -130,7 +130,7 @@ Mandatory parameters are printed with _emphasis_.
 
 **Example:**
 
-* http://localhost:1800/api/course
+* http://localhost:1800/api/courses
 ```
 {
 	title: "Transmission",
