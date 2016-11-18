@@ -133,6 +133,34 @@ Mandatory parameters are printed with _emphasis_.
 * http://localhost:1800/api/courses
 ```
 {
+	title: "Alternating current",
+	description: "Alternating current (AC), is an electric current in which the flow of electric charge periodically reverses direction"
+	author: { id: "5da6bf98-a467-11e6-aedd-4485006d0fd8" }
+}
+```
+
+---
+## Update course
+
+**URL:** http://localhost:1800/api/courses/
+
+**HTTP method:** POST
+
+**Entity parameters:**
+
+| Attribute | Description |
+| ------- | ----------- |
+| **`title`** | Title of new course |
+| **`description`** | Description of new course |
+| **`author`** | Author of new course (given as ID from existing Users) |
+
+**Response:** New course.
+
+**Example:**
+
+* http://localhost:1800/api/courses
+```
+{
 	title: "Transmission",
 	description: "Electric power transmission is the bulk movement of electrical energy from a generating site, such as a power plant, to an electrical substation"
 	author: { id: "5da6bf98-a467-11e6-aedd-4485006d0fd8" }
