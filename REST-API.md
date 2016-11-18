@@ -126,7 +126,7 @@ Mandatory parameters are printed with _emphasis_.
 | **`description`** | Description of new course |
 | **`author`** | Author of new course (given as ID from existing Users) |
 
-**Response:** New course.
+**Response:** New course. (Status 201)
 
 **Example:**
 
@@ -142,7 +142,7 @@ Mandatory parameters are printed with _emphasis_.
 ---
 ## Update course
 
-**URL:** http://localhost:1800/api/courses/f0aabc82-a475-11e6-aedd-4485006d0fd8
+**URL:** http://localhost:1800/api/courses/{id}
 
 **HTTP method:** PUT
 
@@ -154,7 +154,7 @@ Mandatory parameters are printed with _emphasis_.
 | **`description`** | New description value |
 | **`author`** | New author ID (given as ID from existing Users) |
 
-**Response:** Updated course.
+**Response:** Updated course. (Status 200)
 
 **Example:**
 
@@ -166,6 +166,22 @@ Mandatory parameters are printed with _emphasis_.
 	author: { id: "5da6bf98-a467-11e6-aedd-4485006d0fd8" }
 }
 ```
+
+---
+
+## Delete course
+
+**URL:** http://localhost:1800/api/courses/{id}
+
+**HTTP method:** DELETE
+
+**Entity parameters:** None.
+
+**Response:** None. (Status 204)
+
+**Example:**
+
+* http://localhost:1800/api/courses/f0aabc82-a475-11e6-aedd-4485006d0fd8
 
 ---
 
