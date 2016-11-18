@@ -175,7 +175,7 @@ Mandatory parameters are printed with _emphasis_.
 
 **HTTP method:** DELETE
 
-**Entity parameters:** None.
+**Parameters:** None.
 
 **Response:** None. (Status 204)
 
