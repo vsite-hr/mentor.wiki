@@ -128,15 +128,16 @@ Mandatory parameters are printed with _emphasis_.
 
 **Response:** New course.
 
-**Examples:**
+**Example:**
 
 * http://localhost:1800/api/course
-
+```
 {
 	title: "Transmission",
 	description: "Electric power transmission is the bulk movement of electrical energy from a generating site, such as a power plant, to an electrical substation"
 	author: { id: "5da6bf98-a467-11e6-aedd-4485006d0fd8" }
 }
+```
 
 ---
 
