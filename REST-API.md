@@ -292,6 +292,38 @@ Mandatory parameters are printed with _emphasis_.
 
 ---
 
+## Unit thumbnail
+
+**URL:** http://localhost:1800/api/unit/{id}/thumbnail
+
+**HTTP method:** GET
+
+**Parameters:** None
+
+**Response:** Unit thumbnail (JPEG).
+
+**Examples:**
+
+* http://localhost:1800/api/units/8faae33a-b27b-11e6-aedd-4485006d0fd8/thumbnail
+
+---
+
+## Unit content
+
+**URL:** http://localhost:1800/api/unit/{id}/content
+
+**HTTP method:** GET
+
+**Parameters:** None
+
+**Response:** Unit content (type depends on type of unit).
+
+**Examples:**
+
+* http://localhost:1800/api/units/8faae33a-b27b-11e6-aedd-4485006d0fd8/content
+
+---
+
 # Parameter formats
 
 All parameters must be [URL-encoded](https://en.wikipedia.org/wiki/Percent-encoding).
