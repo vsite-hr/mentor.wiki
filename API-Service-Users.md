@@ -13,7 +13,7 @@
 | **`count`** | How many users to return (if omitted, all users are returned) |
 | **`offset`** | Ordinal at which to start counting (if omitted first `count` users are returned) |
 
-**Response:** List of users.
+**Response:** List of [users](API-Entity-User).
 
 **Examples:**
 
