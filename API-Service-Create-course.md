@@ -14,4 +14,4 @@
 
 * POST `http://localhost:1800/api/courses`
 
-   Body: _[course](API-Entity-Course)_
+   _Body: [course](API-Entity-Course)_
