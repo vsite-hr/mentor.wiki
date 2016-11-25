@@ -33,3 +33,20 @@ Units of type `Text` have these attributes:
 | Attribute | Description |
 | --- | --- |
 | **`textUnitType`** | Text unit [type](API-Type-Text-unit) |
+
+### Mentor text units
+
+Text units of type `Mentor` have these attributes:
+
+```
+{
+	"textUnitType": "Mentor",
+	"markupType": "None",
+	"markup": "Primary distribution voltages are 22kV or 11 kV.[10] Only large consumers are fed directly from distribution voltages; most utility customers are connected to a transformer, which reduces the distribution voltage to the low voltage used by lighting and interior wiring systems.\n\nVoltage varies according to its role in the supply and distribution system. According to international standards, there are initially two voltage groups: low voltage (LV): up to and including 1kV AC (or 1.5kV DC) and high voltage (HV): above 1 kV AC (or 1.5 kV DC)."
+}
+```
+
+| Attribute | Description |
+| --- | --- |
+| **`markupType`** | Type of [markup](API-Type-Markup) used to format text. |
+| **`markup`** | Formatted text for this unit. |
