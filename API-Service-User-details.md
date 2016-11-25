@@ -6,7 +6,7 @@
 
 **Parameters:** None
 
-**Response:** User details.
+**Response:** [User](API-Entity-User) details.
 
 **Examples:**
 
