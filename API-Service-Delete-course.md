@@ -6,7 +6,7 @@
 
 **Parameters:** None.
 
-**Response:** None. (Status 204)
+**Response:** Deleted [course](API-Entity-Course).
 
 **Example:**
 
