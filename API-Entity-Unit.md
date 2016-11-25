@@ -20,7 +20,7 @@
 | **`keywords`** | Array of keywords and phrases associated with this unit |
 | **`attributes`** | Attributes specific to each type of unit |
 
-# Text units
+## Text units
 
 Units of type `Text` have these attributes:
 
