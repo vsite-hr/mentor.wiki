@@ -26,7 +26,7 @@ All parameters must be [URL-encoded](https://en.wikipedia.org/wiki/Percent-encod
 
    * [Course details](API-Service-Course-details)
 
-   * [New course](API-Service-New-course)
+   * [Create course](API-Service-Create-course)
 
    * [Update course](API-Service-Update-course)
 
