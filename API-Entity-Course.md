@@ -14,4 +14,4 @@
 | **`id`** | Mentor's internal identificator for this course |
 | **`title`** | Course title |
 | **`description`** | Course description |
-| **`author`** | [User](#user) that owns this course |
+| **`author`** | [User](API-Entity-User) that owns this course |
