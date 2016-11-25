@@ -58,4 +58,8 @@
 
       * [Unit type](API-Type-Unit)
 
+      * [Text unit type](API-Type-Text-unit)
+
+      * [Video unit type](API-Type-Video-unit)
+
       * [Markup type](API-Type-Markup)
