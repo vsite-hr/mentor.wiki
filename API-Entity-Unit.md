@@ -24,9 +24,11 @@
 
 Units of type `Text` have these attributes:
 
+```
 {
 	"textUnitType": "Mentor"
 }
+```
 
 | Attribute | Description |
 | --- | --- |
