@@ -50,3 +50,30 @@ Text units of type `Mentor` have these attributes:
 | --- | --- |
 | **`markupType`** | Type of [markup](API-Type-Markup) used to format text. |
 | **`markup`** | Formatted text for this unit. |
+
+
+----------------------------------
+## Video units
+
+Units of type `Video` have these attributes:
+
+```
+{
+	"videoUnitType": "Mentor",
+	"width": 320,
+	"height": 240,
+	"duration": 315
+}
+```
+
+| Attribute | Description |
+| --- | --- |
+| **`videoUnitType`** | Video unit [type](API-Type-Video-unit) |
+| **`width`** | Video width, in pixels. |
+| **`height`** | Video height, in pixels. |
+| **`duration`** | Video duration, in seconds. |
+
+### Mentor video units
+
+Video units of type `Mentor` do not have any additional attributes.
+
