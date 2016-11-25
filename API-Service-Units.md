@@ -8,14 +8,14 @@
 
 | Parameter | Description |
 | ------- | ----------- |
-| **`type`** | Show only units of given [type](#unit-types) |
+| **`type`** | Show only units of given [type](API-Type-Unit) |
 | **`title`** | Show only units with given title (may be only part of title) |
 | **`author`** | Show only units from this author (given as ID) |
 | **`lecture`** | Show only units from this lecture (given as ID) |
 | **`count`** | How many units to return (if omitted, all units are returned) |
 | **`offset`** | Ordinal at which to start counting (if omitted first `count` units are returned) |
 
-**Response:** List of units.
+**Response:** List of [units](API-Entity-Unit).
 
 **Examples:**
 
