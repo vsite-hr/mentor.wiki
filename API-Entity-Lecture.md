@@ -14,4 +14,4 @@
 | **`id`** | Mentor's internal identificator for this lecture |
 | **`title`** | Lecture title |
 | **`description`** | Lecture description |
-| **`author`** | [User](#user) that owns this lecture |
+| **`author`** | [User](API-Entity-User) that owns this lecture |
