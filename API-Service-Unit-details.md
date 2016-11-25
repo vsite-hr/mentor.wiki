@@ -6,7 +6,7 @@
 
 **Parameters:** None
 
-**Response:** Unit details.
+**Response:** [Unit](API-Entity-Unit) details.
 
 **Examples:**
 
