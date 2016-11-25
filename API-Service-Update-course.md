@@ -5,3 +5,5 @@
 **HTTP method:** PUT
 
 **HTTP method body:** [Course](API-Entity-Course) in JSON format.
+
+**Response:** Updated course.
