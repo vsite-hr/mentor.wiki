@@ -6,7 +6,7 @@
 
 **Parameters:** None
 
-**Response:** Lecture details.
+**Response:** [Lecture](API-Entity-Lecture) details.
 
 **Examples:**
 
