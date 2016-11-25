@@ -6,7 +6,7 @@
 
 **Parameters:** None
 
-**Response:** Application [status](#status).
+**Response:** Application [status](API-Entity-Status).
 
 **Examples:**
 
