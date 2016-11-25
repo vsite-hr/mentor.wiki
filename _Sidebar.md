@@ -24,7 +24,7 @@
 
       * [Course details](API-Service-Course-details)
 
-      * [New course](API-Service-New-course)
+      * [New course](API-Service-Create-course)
 
       * [Update course](API-Service-Update-course)
 
