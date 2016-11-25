@@ -13,7 +13,7 @@
 | **`count`** | How many courses to return (if omitted, all courses are returned) |
 | **`offset`** | Ordinal at which to start counting (if omitted first `count` courses are returned) |
 
-**Response:** List of courses.
+**Response:** List of [courses](API-Entity-Course).
 
 **Examples:**
 
