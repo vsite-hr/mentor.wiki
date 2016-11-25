@@ -9,3 +9,9 @@
 **Body:** [Course](API-Entity-Course) to create.
 
 **Response:** Newly created course.
+
+**Examples:**
+
+* POST `http://localhost:1800/api/courses`
+
+   Body: _[course](API-Entity-Course)_
