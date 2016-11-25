@@ -6,6 +6,6 @@
 
 **Parameters:** None
 
-**Body:** [Course](API-Entity-Course) in JSON format.
+**Body:** [Course](API-Entity-Course) to create.
 
 **Response:** Newly created course.
