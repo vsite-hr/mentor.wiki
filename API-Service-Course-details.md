@@ -6,7 +6,7 @@
 
 **Parameters:** None
 
-**Response:** Course details.
+**Response:** [Course](API-Entity-Course) details.
 
 **Examples:**
 
