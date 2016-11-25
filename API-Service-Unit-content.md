@@ -6,7 +6,7 @@
 
 **Parameters:** None
 
-**Response:** Unit content (type depends on type of unit).
+**Response:** Unit content (depends on [type of unit](API-Type-Unit)).
 
 **Examples:**
 
