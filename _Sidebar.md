@@ -53,3 +53,9 @@
       * [Lecture](API-Entity-Lecture)
 
       * [Unit](API-Entity-Unit)
+
+   * Types
+
+      * [Unit type](API-Type-Unit)
+
+      * [Markup type](API-Type-Markup)
