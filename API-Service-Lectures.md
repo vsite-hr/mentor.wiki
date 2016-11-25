@@ -14,7 +14,7 @@
 | **`count`** | How many lectures to return (if omitted, all lectures are returned) |
 | **`offset`** | Ordinal at which to start counting (if omitted first `count` lectures are returned) |
 
-**Response:** List of lectures.
+**Response:** List of [lectures](API-Entity-Lecture).
 
 **Examples:**
 
