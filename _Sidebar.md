@@ -29,3 +29,27 @@
       * [Update course](API-Service-Update-course)
 
       * [Delete course](API-Service-Delete-course)
+
+      * [Lectures](API-Service-Lectures)
+
+      * [Lecture details](API-Service-Lecture-details)
+
+      * [Units](API-Service-Units)
+
+      * [Unit details](API-Service-Unit-details)
+
+      * [Unit thumbnail](API-Service-Unit-thumbnail)
+
+      * [Unit content](API-Service-Unit-content)
+
+   * Entites
+
+      * [Status](API-Entity-Status)
+
+      * [User](API-Entity-User)
+
+      * [Course](API-Entity-Course)
+
+      * [Lecture](API-Entity-Lecture)
+
+      * [Unit](API-Entity-Unit)
