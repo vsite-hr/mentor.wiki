@@ -24,4 +24,4 @@
 
 * `http://localhost:1800/api/lectures?course=f0aabc82-a475-11e6-aedd-4485006d0fd8`
 
-* `http://localhost:1800/api/lecture?title=transmission&course=f0aabc82-a475-11e6-aedd-4485006d0fd8`
+* `http://localhost:1800/api/lectures?title=transmission&course=f0aabc82-a475-11e6-aedd-4485006d0fd8`
