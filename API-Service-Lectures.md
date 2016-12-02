@@ -1,6 +1,6 @@
 ## Lectures
 
-**URL:** `http://localhost:1800/api/lecture/list`
+**URL:** `http://localhost:1800/api/lectures`
 
 **HTTP method:** GET
 
@@ -18,7 +18,7 @@
 
 **Examples:**
 
-* `http://localhost:1800/api/lecture/list`
+* `http://localhost:1800/api/lectures`
 
 * `http://localhost:1800/api/lecture/list?title=transmission`
 
