@@ -1,6 +1,6 @@
 ## Delete lecture
 
-**URL:** `http://localhost:1800/api/lectures/{id}`
+**URL:** `http://localhost:1800/api/lectures`
 
 **HTTP method:** DELETE
 
@@ -8,11 +8,11 @@
 
 | Parameter | Description |
 | ------- | ----------- |
-| **`lectureId`** | ID of lecture that will be updated |
+| **`lectureId`** | ID of lecture that will be deleted |
 
 
 **Response:** Deleted [lecture](API-Entity-Lecture).
 
 **Examples:**
 
-* DELETE `http://localhost:1800/api/lectures/200ceefa-a476-11e6-aedd-4485006d0fd8`
+* DELETE `http://localhost:1800/api/lectures?lectureId200ceefa-a476-11e6-aedd-4485006d0fd8`
