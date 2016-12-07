@@ -4,7 +4,12 @@
 
 **HTTP method:** DELETE
 
-**Parameters:** None.
+**Parameters:**
+
+| Parameter | Description |
+| ------- | ----------- |
+| **`lectureId`** | ID of lecture that will be updated |
+
 
 **Response:** Deleted [lecture](API-Entity-Lecture).
 
