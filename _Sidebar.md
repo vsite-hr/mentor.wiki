@@ -34,6 +34,8 @@
 
       * [Lecture details](API-Service-Lecture-details)
 
+      * [Lecture details](API-Service-Create-Lecture)
+
       * [Units](API-Service-Units)
 
       * [Unit details](API-Service-Unit-details)
