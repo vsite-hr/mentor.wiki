@@ -12,7 +12,7 @@
 
 **Body:** [Lecture](API-Entity-Lecture) to modify.
 
-**Response:** Updated lecture.
+**Response:** Updated [Lecture](API-Entity-Lecture).
 
 **Examples:**
 
