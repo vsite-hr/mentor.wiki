@@ -1,10 +1,14 @@
 ## Update lecture
 
-**URL:** `http://localhost:1800/api/lectures/{id}`
+**URL:** `http://localhost:1800/api/lectures`
 
 **HTTP method:** PUT
 
-**Parameters:** None
+**Parameters:** 
+
+| Parameter | Description |
+| ------- | ----------- |
+| **`lectureId`** | ID of lecture that will be updated |
 
 **Body:** [Lecture](API-Entity-Lecture) to modify.
 
