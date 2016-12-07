@@ -1,0 +1,17 @@
+## Update lecture
+
+**URL:** `http://localhost:1800/api/lectures/{id}`
+
+**HTTP method:** PUT
+
+**Parameters:** None
+
+**Body:** [Lecture](API-Entity-Lecture) to modify.
+
+**Response:** Updated lecture.
+
+**Examples:**
+
+* PUT `http://localhost:1800/api/lectures/200ceefa-a476-11e6-aedd-4485006d0fd8`
+
+   _Body: [lecture](API-Entity-lecture)_
