@@ -40,6 +40,8 @@
 
       * [Delete lecture](API-Service-Delete-Lecture)
 
+      * [Lecture thumbnail](API-Service-Lecture-thumbnail)
+
       * [Units](API-Service-Units)
 
       * [Unit details](API-Service-Unit-details)
