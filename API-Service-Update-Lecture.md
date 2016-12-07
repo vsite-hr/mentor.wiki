@@ -8,7 +8,7 @@
 
 | Parameter | Description |
 | ------- | ----------- |
-| **`lectureId`** | ID of lecture that will be updated |
+| **`lecture`** | ID of lecture that will be updated |
 
 **Body:** [Lecture](API-Entity-Lecture) to modify.
 
@@ -16,6 +16,6 @@
 
 **Examples:**
 
-* PUT `http://localhost:1800/api/lectures?lectureId=200ceefa-a476-11e6-aedd-4485006d0fd8`
+* PUT `http://localhost:1800/api/lectures?lecture=200ceefa-a476-11e6-aedd-4485006d0fd8`
 
    _Body: [lecture](API-Entity-lecture)_
