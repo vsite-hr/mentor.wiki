@@ -8,7 +8,7 @@
 
 | Parameter | Description |
 | ------- | ----------- |
-| **`lectureId`** | ID of lecture that will be deleted |
+| **`lecture`** | ID of lecture that will be deleted |
 
 
 **Response:** Deleted [Lecture](API-Entity-Lecture).
