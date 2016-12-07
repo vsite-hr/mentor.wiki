@@ -6,7 +6,7 @@
 
 **Parameters:** None
 
-**Body:** [Lectures](API-Entity-Lectures) to create.
+**Body:** [Lecture](API-Entity-Lectures) to create.
 
 **Response:** Newly created lectures.
 
@@ -14,4 +14,4 @@
 
 * POST `http://localhost:1800/api/lectures`
 
-   _Body: [Lectures](API-Entity-Lectures)_
+   _Body: [Lecture](API-Entity-Lectures)_
