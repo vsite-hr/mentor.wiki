@@ -11,7 +11,7 @@
 | **`lectureId`** | ID of lecture that will be deleted |
 
 
-**Response:** Deleted [lecture](API-Entity-Lecture).
+**Response:** Deleted [Lecture](API-Entity-Lecture).
 
 **Examples:**
 
