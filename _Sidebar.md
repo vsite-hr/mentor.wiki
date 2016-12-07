@@ -36,6 +36,10 @@
 
       * [Create lecture](API-Service-Create-Lecture)
 
+      * [Update lecture](API-Service-Update-Lecture)
+
+      * [Delete lecture](API-Service-Delete-Lecture)
+
       * [Units](API-Service-Units)
 
       * [Unit details](API-Service-Unit-details)
