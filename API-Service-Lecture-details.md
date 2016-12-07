@@ -1,6 +1,6 @@
 ## Lecture details
 
-**URL:** `http://localhost:1800/api/lecture/{id}`
+**URL:** `http://localhost:1800/api/lectures/{id}`
 
 **HTTP method:** GET
 
