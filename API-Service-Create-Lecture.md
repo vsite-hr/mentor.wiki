@@ -8,7 +8,7 @@
 
 **Body:** [Lecture](API-Entity-Lecture) to create.
 
-**Response:** Newly created lectures.
+**Response:** Newly created lecture.
 
 **Examples:**
 
