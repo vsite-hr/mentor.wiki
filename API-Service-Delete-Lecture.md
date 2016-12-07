@@ -15,4 +15,4 @@
 
 **Examples:**
 
-* DELETE `http://localhost:1800/api/lectures?lectureId200ceefa-a476-11e6-aedd-4485006d0fd8`
+* DELETE `http://localhost:1800/api/lectures?lectureId=200ceefa-a476-11e6-aedd-4485006d0fd8`
