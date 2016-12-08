@@ -1,6 +1,6 @@
 ## Lecture thumbnail
 
-**URL:** `http://localhost:1800/api/lectures/{id}/thumbnail`
+**URL:** `http://localhost:1800/api/lectures/{lectureId}/thumbnail`
 
 **HTTP method:** GET
 
