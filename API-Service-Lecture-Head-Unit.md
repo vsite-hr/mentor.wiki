@@ -1,6 +1,6 @@
 ## Lecture head unit
 
-**URL:** `http://localhost:1800/api/lectures/{lectureId}/unit`
+**URL:** `http://localhost:1800/api/lectures/{lectureID}/unit`
 
 **HTTP method:** GET
 
